@@ -78,6 +78,11 @@ a:focus-visible, button:focus-visible {
   font-size: clamp(1rem, 2vw, 1.5rem);
   max-width: 100%;
 }
+#home button:hover{
+  scale: 1em;
+  background-color: #5c3e6f;
+  color: white;
+}
 
 /* À PROPOS : deux colonnes souples, sans marges qui déplacent le contenu. */
 #about {
@@ -120,6 +125,34 @@ a:focus-visible, button:focus-visible {
   min-height: 44px;
   max-width: 100%;
   font-size: 1rem;
+}
+#about .contente .btna:hover{
+  scale: 1em;
+  background-color: #5c3e6f;
+  color: white;
+}
+.cards .cart .btna{
+    border: 1px solid purple;
+  border-radius: 50px;
+  color: purple;
+  background: white;
+  padding: 10px 16px;
+  min-height: 44px;
+  max-width: 100%;
+  font-size: 1rem;
+}
+.cards .cart .btna:hover{
+  scale: 1em;
+  background-color: #5c3e6f;
+  color: white;
+}
+.cards .cart img{
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 28rem;
+  border-radius: clamp(16px, 3vw, 50px);
 }
 
 /* PORTFOLIO : les emplacements existants suivent une grille adaptable. */
