@@ -21,6 +21,8 @@ body {
   padding: 16px 24px;
   background: #f0f5eb;
   border-bottom: 1px solid #d5dfce;
+  height: 12rem;
+  width: auto;
 }
 
 /* NAVIGATION ORDINATEUR : les liens sont alignés horizontalement. */
@@ -54,6 +56,7 @@ a:focus-visible, button:focus-visible {
     font-weight: 900;
     font-family: Arial, Helvetica, sans-serif;
     font-size: xx-large;
+    
 }
 
 /* HAMBURGER : caché sur ordinateur, affiché par la media query sur mobile. */
@@ -97,6 +100,8 @@ a:focus-visible, button:focus-visible {
 }
 .hero-titel{
     font-size: 6em;
+    margin-top: 0px;
+    margin-bottom: 0px;
 }
 .txtw{
     color: rgba(255, 255, 255, 0.623);
@@ -105,12 +110,55 @@ a:focus-visible, button:focus-visible {
 #home button{
     color:rgba(255, 255, 255, 0.959);
     background-color:rgba(255, 255, 255, 0.19);
-    border-radius:  45%;;
+    border-radius:  50px;
     padding: 25px;
     font-size: x-large;
 
 }
+#about{
+    background-color:white;
+    
+    padding-top: 150px;
+    gap: 50px;
+}
+#about img{
+    max-height: 550px;
+    border-radius: 50px;
+    margin-top: 350px;
+    margin-left: 50px;
+    position: relative;
+    z-index: 10;
+    display: inline-block;
+    
+}
+#about .txt {
+    display: inline-block;
+    flex-direction: column;
+    position: relative;
+    z-index: 100;
+    margin-left: 750px;
+    margin-top: -850px;
+    
+    
+}
+#about div h3{
+    font-size: 6em;
+}
+#about div .stitel{
+    font-size: 4em;
+}
+#about div p{
+    font-size: 1em;
+}
 
+#about .contente .btna{
+    border-radius: 50px;
+    color:purple;
+    background-color:white;
+    margin-left: 750px;
+    padding: 1.2rem,3rem;
+   
+}
 /* RESPONSIVE : ces règles s'appliquent jusqu'à 768px inclus.
    Au-dessus de 768px, les règles ordinateur précédentes restent utilisées. */
 @media (max-width: 768px) {
@@ -130,4 +178,6 @@ a:focus-visible, button:focus-visible {
   .logo{
     display: flex;
   }
+  
 }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
