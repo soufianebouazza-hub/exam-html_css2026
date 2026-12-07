@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cfitech</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <!-- La page contient seulement un en-tête avec le bouton et la navigation. -->
+  <header class="entete">
+    <!-- Le bouton est masqué sans JS. Ses trois span dessinent le hamburger.
+         aria-controls désigne la navigation pilotée.
+         aria-expanded indique si le menu mobile est ouvert. -->
+    <button class="hamburger" id="hamburger" type="button"
+            aria-label="Ouvrir le menu" aria-controls="navigation"
+            aria-expanded="false" hidden>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+    <span class="logo" >Cfitech</span>
+
+    <!-- Ces liens sont des exemples : remplace # par tes pages ou tes ancres.
+         Aucun contenu supplémentaire n'est ajouté dans cet exemple minimal. -->
+    <nav class="navigation" id="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#home">home</a></li>
+        <li><a href="#about">about</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <p class="txtw">Creative Designer</p>
+    <h2 class="hero-titel">Transforming Ideas <br> Into Beautiful <br>Experiences</h2>
+    <p class="txtw">craft digital experiences that captivate, engage, and inspire <br> through thoughtful design and innovative solutions</p>
+    <button href="#">Explore My Work</button>
+  </main>
+  <section id="about">
+        <img src="./img/smiling-girl-computer-desktop.jpg" alt="smiling-girl-computer-desktop">
+        <div class="txt">
+             <h3>About Me</h3>
+             <p class="stitel">Passionate about creating meaningful digital experiences</p>
+            <p>
+            With over 5 years of experience in digital design, I specialize in creating user-centered solutions <br> that bridge the gap between functionality and aesthetics. My approach combines strategic <br> thinking with creative execution to deliver impactful results.
+            <br><br><br>
+            I believe that great design is not just about how it looks, but how it works and how it makes <br> people feel. Every project is an opportunity to solve problems and create connections that <br> matter.
+            <br><br><br>
+            When I'm not designing, you'll find me exploring new technologies, sketching <br> ideas, or seeking inspiration in nature and architecture.</p>
+                
+               
+        </div>    
+            <section class="contente">
+                <button class="btna">UI/UX Design</button>
+                <button class="btna">Web Development</button>
+                <button class="btna">Brand Identity</button>
+                <button class="btna">Motion Graphics</button>
+                <button class="btna">Prototyping</button>
+                <button class="btna">Design Systems</button>
+            </section> 
+
+  </section>
+  <section class="les">
+    <h3>Featured Work</h3>
+    <div class="cards">
+        <div class="cart"></div>
+        <div class="cart"></div>
+        <div class="cart"></div>
+        <div class="cart"></div>
+        <div class="cart"></div>
+        <div class="cart"></div>
+    </div>     
+  </section>
+
+</body>
+</html>
