@@ -140,6 +140,7 @@ a:focus-visible, button:focus-visible {
   min-height: 44px;
   max-width: 100%;
   font-size: 1rem;
+  margin-top: 25px;
 }
 .cards .cart .btna:hover{
   scale: 1em;
@@ -151,8 +152,33 @@ a:focus-visible, button:focus-visible {
   width: 100%;
   max-width: 100%;
   height: auto;
-  max-height: 28rem;
+  max-height: 270px;
   border-radius: clamp(16px, 3vw, 50px);
+}
+.cards .cart .titelc{
+  color: rgb(13, 13, 71);
+  font-size: clamp(0.5rem, 1.5vw, 1.5rem); 
+  line-height: 1.1;
+   max-width: 100%;
+   margin-top: 25px;
+   padding-right: 20px;
+}
+.cards .cart .prc{
+  color: rgba(15, 15, 69, 0.673);
+  margin-top: 25px;
+}
+.cards .cart{
+  box-shadow: 5px 10px #888888;
+  border: solid black;
+  border-radius: 50px;
+  min-height: 600px;
+  padding-top: 30px;
+  
+}
+.cards{
+  min-height: 600px;
+  margin-bottom: 200px;
+  
 }
 
 /* PORTFOLIO : les emplacements existants suivent une grille adaptable. */
