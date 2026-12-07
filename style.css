@@ -87,8 +87,9 @@ a:focus-visible, button:focus-visible {
 @media (max-width: 768px) {
   /* Le menu peut passer sous le bouton et occuper toute la largeur. */
   .entete { flex-wrap: wrap; gap: 12px; }
-  .navigation { width: 100%; }
-  .navigation ul { flex-direction: column; gap: 4px; }
+  .navigation { width: 100%; height:100vh; background-color: rgb(7, 7, 63);}
+  .navigation ul { flex-direction: column; gap: 4px; align-items: center; margin-top: 150px; }
+  .navigation ul li a{color: purple; font-size: x-large;}
 
   /* JS ajoute la classe js au document quand il est prêt.
      Sans JS, les liens restent visibles et utilisables sur mobile. */
