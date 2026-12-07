@@ -1,0 +1,183 @@
+/* BASE : le padding et les bordures sont inclus dans la largeur des éléments. */
+* { box-sizing: border-box; }
+
+/* On supprime les marges du navigateur et on choisit une police simple. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f5e8ff 0%, #e0b0ff 50%, #5c3e6f 100%);
+
+  color: #233d35;
+}
+
+/* hidden garde le bouton masqué tant que JavaScript ne l'a pas activé. */
+[hidden] { display: none !important; }
+
+/* EN-TÊTE : Flexbox place le menu à droite sur ordinateur. */
+.entete {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 16px 24px;
+  background: #f0f5eb;
+  border-bottom: 1px solid #d5dfce;
+  height: 12rem;
+  width: auto;
+}
+
+/* NAVIGATION ORDINATEUR : les liens sont alignés horizontalement. */
+.navigation ul {
+  display: flex;
+  gap: 12px;
+  list-style: none; /* Retire les puces de la liste. */
+  margin: 0;
+  padding: 0;
+}
+
+/* Les liens ont une zone cliquable confortable. */
+.navigation a {
+  display: block;
+  padding: 12px 16px;
+  border-radius: 6px;
+  color: #233d35;
+  text-decoration: none;
+}
+
+/* Le survol et le focus clavier permettent de repérer le lien sélectionné. */
+.navigation a:hover { color: purple; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #527332;
+  outline-offset: 3px;
+}
+.logo{
+    color: #5c3e6f;
+    display: flex;
+    margin-right: 950px;
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    
+}
+
+/* HAMBURGER : caché sur ordinateur, affiché par la media query sur mobile. */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid #aebfa3;
+  border-radius: 6px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+/* Chaque span forme un trait horizontal de 22px de large et 2px de haut. */
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #233d35;
+}
+
+/* Quand le menu est ouvert, le premier et le dernier trait forment une croix.
+   7px correspond à la hauteur d'un trait (2px) + l'espace entre eux (5px). */
+.hamburger[aria-expanded="true"] span:first-child {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.hamburger[aria-expanded="true"] span:last-child {
+  transform: translateY(-7px) rotate(-45deg);
+}
+#home{
+    text-align: center;
+    color: white;
+    padding: 0 150px;
+    max-height: 600px;
+}
+.hero-titel{
+    font-size: 6em;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.txtw{
+    color: rgba(255, 255, 255, 0.623);
+    font-size: large;
+}
+#home button{
+    color:rgba(255, 255, 255, 0.959);
+    background-color:rgba(255, 255, 255, 0.19);
+    border-radius:  50px;
+    padding: 25px;
+    font-size: x-large;
+
+}
+#about{
+    background-color:white;
+    
+    padding-top: 150px;
+    gap: 50px;
+}
+#about img{
+    max-height: 550px;
+    border-radius: 50px;
+    margin-top: 350px;
+    margin-left: 50px;
+    position: relative;
+    z-index: 10;
+    display: inline-block;
+    
+}
+#about .txt {
+    display: inline-block;
+    flex-direction: column;
+    position: relative;
+    z-index: 100;
+    margin-left: 750px;
+    margin-top: -850px;
+    
+    
+}
+#about div h3{
+    font-size: 6em;
+}
+#about div .stitel{
+    font-size: 4em;
+}
+#about div p{
+    font-size: 1em;
+}
+
+#about .contente .btna{
+    border-radius: 50px;
+    color:purple;
+    background-color:white;
+    margin-left: 750px;
+    disp
+   
+}
+/* RESPONSIVE : ces règles s'appliquent jusqu'à 768px inclus.
+   Au-dessus de 768px, les règles ordinateur précédentes restent utilisées. */
+@media (max-width: 768px) {
+  /* Le menu peut passer sous le bouton et occuper toute la largeur. */
+  .entete { flex-wrap: wrap; gap: 12px;  background-color: white;}
+  .navigation { width: 100%; height:100vh; background-color: rgb(7, 7, 63);}
+  .navigation ul { flex-direction: column; gap: 4px; align-items: center; margin-top: 150px; }
+  .navigation ul li a{color: purple; font-size: x-large;}
+
+  /* JS ajoute la classe js au document quand il est prêt.
+     Sans JS, les liens restent visibles et utilisables sur mobile. */
+  .js .hamburger { display: flex; }
+  .js .navigation { display: none; }
+
+  /* JS ajoute ouvert au clic : la navigation redevient visible. */
+  .js .navigation.ouvert { display: block; }
+  .logo{
+    display: flex;
+  }
+  
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

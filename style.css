@@ -6,7 +6,7 @@ body {
   margin: 0;
   font-family: Arial, sans-serif;
   background: linear-gradient(135deg, #f5e8ff 0%, #e0b0ff 50%, #5c3e6f 100%);
-
+ 
   color: #233d35;
 }
 
@@ -150,13 +150,20 @@ a:focus-visible, button:focus-visible {
 #about div p{
     font-size: 1em;
 }
+.contente{
+    
+  display: grid;
+  grid-template-columns: 200px 200px 200px 200px;
+  margin-left: 600px;
+  margin-top: 25px;
 
+}
 #about .contente .btna{
     border-radius: 50px;
     color:purple;
     background-color:white;
-    margin-left: 750px;
-    padding: 1.2rem,3rem;
+    padding: 5px 5px;
+   font-size: 1em;
    
 }
 /* RESPONSIVE : ces règles s'appliquent jusqu'à 768px inclus.
