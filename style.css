@@ -20,6 +20,9 @@ p, h2, h3, h4 { overflow-wrap: anywhere; }
   padding: 16px clamp(16px, 4vw, 64px);
   background: #f0f5eb;
   border-bottom: 1px solid #d5dfce;
+  position: sticky;
+  z-index: 30;
+  top: 0px;
 }
 .navigation ul { display: flex; gap: 12px; list-style: none; }
 .navigation a {
@@ -179,6 +182,9 @@ a:focus-visible, button:focus-visible {
   min-height: 600px;
   margin-bottom: 200px;
   
+}
+#Portfolio{
+  background-color:white;
 }
 
 /* PORTFOLIO : les emplacements existants suivent une grille adaptable. */
